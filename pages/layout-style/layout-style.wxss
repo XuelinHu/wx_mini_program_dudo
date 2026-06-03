@@ -1,0 +1,10 @@
+.card { background:#fff; border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.row { display:flex; gap:16rpx; }
+.flex-item { flex:1; text-align:center; padding:18rpx; background:#dbeafe; border-radius:12rpx; }
+.block-box { background:#f1f5f9; padding:14rpx; border-radius:10rpx; margin-bottom:10rpx; }
+.inline-box { display:inline-block; background:#e2e8f0; padding:10rpx 14rpx; border-radius:10rpx; margin-right:10rpx; }
+.size-demo { width:300rpx; height:120rpx; margin:10rpx 0; border:2rpx solid #93c5fd; background:linear-gradient(120deg,#dbeafe,#eff6ff); display:flex; align-items:center; justify-content:center; }
+.round { border-radius:36rpx; }
+.scroll-box { height:220rpx; background:#f8fafc; border-radius:12rpx; padding:10rpx; box-sizing:border-box; }
+.scroll-item { padding:12rpx; margin-bottom:8rpx; background:#fff; border-radius:8rpx; }

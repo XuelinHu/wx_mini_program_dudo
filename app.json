@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/notebook/notebook",
+    "pages/basic-view/basic-view",
+    "pages/form-controls/form-controls",
+    "pages/layout-style/layout-style",
+    "pages/list-condition/list-condition",
+    "pages/events-interaction/events-interaction",
+    "pages/navigation-demo/navigation-demo",
+    "pages/feedback-demo/feedback-demo",
+    "pages/capability-demo/capability-demo",
+    "pages/component-demo/component-demo"
+  ],
+  "window": {
+    "navigationBarTitleText": "Mini Program Playground",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f7fb",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#64748b",
+    "selectedColor": "#1d4ed8",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "Handbook",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home-active.png"
+      },
+      {
+        "pagePath": "pages/notebook/notebook",
+        "text": "Notes",
+        "iconPath": "images/note.png",
+        "selectedIconPath": "images/note-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="intro-card">
+    <view class="intro-title">Mini Program Learning Handbook</view>
+    <view class="intro-desc">Click modules one by one. Each page includes goal, basic demo, interaction area, key points, and code snippet.</view>
+  </view>
+
+  <view class="search-box">
+    <input
+      class="search-input"
+      placeholder="Search by module name/category/keyword"
+      value="{{keyword}}"
+      bindinput="onSearchInput"
+    />
+    <button class="clear-btn" size="mini" bindtap="clearKeyword">Clear</button>
+  </view>
+
+  <view class="result-count">{{filteredModules.length}} modules found</view>
+
+  <block wx:if="{{filteredModules.length}}">
+    <view
+      wx:for="{{filteredModules}}"
+      wx:key="id"
+      class="module-item"
+      data-path="{{item.path}}"
+      bindtap="openModule"
+    >
+      <view class="top-row">
+        <view class="name">{{item.name}}</view>
+        <view class="difficulty difficulty-{{item.difficultyType}}">{{item.difficulty}}</view>
+      </view>
+      <view class="category">{{item.category}}</view>
+      <view class="desc">{{item.desc}}</view>
+    </view>
+  </block>
+
+  <view wx:else class="empty-box">
+    No matched module. Try searching "form" or "navigation".
+  </view>
+</view>

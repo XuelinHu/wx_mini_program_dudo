@@ -1,0 +1,53 @@
+.module-item {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  margin-bottom: 16rpx;
+  box-shadow: 0 6rpx 14rpx rgba(15, 23, 42, 0.05);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.name {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.category {
+  font-size: 24rpx;
+  color: #1d4ed8;
+  margin-bottom: 8rpx;
+}
+
+.desc {
+  font-size: 24rpx;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.difficulty {
+  font-size: 22rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+}
+
+.difficulty-entry {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.difficulty-basic {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.difficulty-advance {
+  background: #fef3c7;
+  color: #92400e;
+}

@@ -1,0 +1,6 @@
+.card { background:#fff; border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.from-box { background:#dbeafe; color:#1e3a8a; border-radius:12rpx; padding:14rpx; margin-bottom:18rpx; }
+.btn-grid { display:grid; grid-template-columns:1fr 1fr; gap:12rpx; }
+.tip-bar { background:#ecfeff; color:#0e7490; border-radius:10rpx; padding:14rpx; }
+.tip-empty { color:#64748b; }

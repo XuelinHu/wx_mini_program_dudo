@@ -1,0 +1,8 @@
+<view class="module-item" bindtap="openModule">
+  <view class="top-row">
+    <view class="name">{{module.name}}</view>
+    <view class="difficulty difficulty-{{module.difficultyType}}">{{module.difficulty}}</view>
+  </view>
+  <view class="category">{{module.category}}</view>
+  <view class="desc">{{module.desc}}</view>
+</view>

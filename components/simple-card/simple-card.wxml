@@ -1,0 +1,5 @@
+<view class="card" bindtap="handleTap">
+  <view class="title">{{title}}</view>
+  <view wx:if="{{desc}}" class="desc">{{desc}}</view>
+  <slot></slot>
+</view>

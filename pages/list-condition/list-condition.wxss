@@ -1,0 +1,7 @@
+.card { background:#fff; border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.lesson-item { display:flex; justify-content:space-between; padding:12rpx; background:#f8fafc; border-radius:10rpx; margin-bottom:8rpx; }
+.status { color:#475569; font-size:24rpx; }
+.detail { padding:12rpx; background:#e2e8f0; border-radius:10rpx; margin-bottom:10rpx; }
+.btn-row { display:flex; gap:12rpx; }
+.empty { color:#64748b; }

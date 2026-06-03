@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "Custom Components",
+  "usingComponents": {
+    "simple-card": "/components/simple-card/simple-card",
+    "module-item": "/components/module-item/module-item"
+  }
+}

@@ -1,0 +1,8 @@
+.card { background: #fff; border-radius: 16rpx; padding: 20rpx; margin-bottom: 20rpx; }
+.card-title { font-weight: 700; margin-bottom: 14rpx; }
+.label { margin: 14rpx 0 8rpx; color: #334155; font-size: 24rpx; }
+.input,.textarea,.picker { background: #f8fafc; border-radius: 10rpx; padding: 14rpx; }
+.textarea { min-height: 140rpx; }
+.btn-row { margin-top: 16rpx; display: grid; gap: 12rpx; }
+label { margin-right: 16rpx; }
+.result { margin-top: 12rpx; color: #1d4ed8; }

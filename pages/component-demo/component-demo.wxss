@@ -1,0 +1,3 @@
+.card { background:#fff; border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.message { color:#1d4ed8; }

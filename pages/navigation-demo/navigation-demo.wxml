@@ -1,0 +1,37 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>掌握页面跳转 API、参数传递方式与页面生命周期基础。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">1) 导航 API 练习区</view>
+    <view class="btn-grid">
+      <button size="mini" bindtap="toByNavigate">navigateTo + 参数</button>
+      <button size="mini" bindtap="toByRedirect">redirectTo</button>
+      <button size="mini" bindtap="toBySwitchTab">switchTab</button>
+      <button size="mini" bindtap="toByReLaunch">reLaunch</button>
+      <button size="mini" bindtap="backOne">navigateBack</button>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">2) 生命周期日志</view>
+    <view wx:for="{{lifeLogs}}" wx:key="index" class="log-item">{{item}}</view>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>navigateTo 会保留当前页在栈中，redirectTo 会替换当前页；switchTab 只能跳到 tabBar 页面。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>给参数增加 id；在目标页 onLoad 打印 options；对比 navigateTo 与 redirectTo 返回行为。</view>
+  </view>
+</view>

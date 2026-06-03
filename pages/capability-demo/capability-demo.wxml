@@ -1,0 +1,52 @@
+<view class="container" style="background: {{themeConfig.pageBg}}; color: {{themeConfig.textColor}}; min-height: 100vh;">
+  <view class="goal-box" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="goal-title">学习目标</view>
+    <view>掌握缓存、本地 CRUD、主题切换、模拟请求、下拉刷新和触底加载。</view>
+  </view>
+
+  <view class="card" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="card-title">1) 获取用户输入并保存缓存</view>
+    <input class="input" placeholder="输入你的昵称" value="{{username}}" bindinput="onUsernameInput" />
+    <button size="mini" bindtap="saveUsername">保存到本地缓存</button>
+  </view>
+
+  <view class="card" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="card-title">2) 模拟待办列表（本地 CRUD）</view>
+    <input class="input" placeholder="新增待办" value="{{todoInput}}" bindinput="onTodoInput" />
+    <button size="mini" bindtap="addTodo">新增待办</button>
+
+    <view wx:if="{{todos.length === 0}}" class="empty">暂无待办</view>
+    <view wx:for="{{todos}}" wx:key="id" class="todo-row">
+      <text class="todo-text {{item.done ? 'done' : ''}}" data-id="{{item.id}}" bindtap="toggleTodo">{{item.text}}</text>
+      <button size="mini" type="warn" data-id="{{item.id}}" bindtap="removeTodo">删除</button>
+    </view>
+  </view>
+
+  <view class="card" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="card-title">3) 主题切换</view>
+    <view>当前主题：{{theme}}</view>
+    <button size="mini" bindtap="switchTheme">切换浅色 / 深色</button>
+  </view>
+
+  <view class="card" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="card-title">4) 模拟请求列表 + 下拉刷新 + 触底加载</view>
+    <view class="hint">下拉页面触发刷新；滚动到底部自动追加数据。</view>
+    <view wx:for="{{requestList}}" wx:key="id" class="req-item">{{item.title}}</view>
+    <view class="hint">{{loadingMore ? '正在加载...' : '继续上拉触底加载更多'}}</view>
+  </view>
+
+  <view class="tip-box" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="tip-title">学习要点</view>
+    <view>缓存适合存少量本地状态；列表数据推荐统一由 data 驱动；刷新与加载更多本质都是请求分页。</view>
+  </view>
+
+  <view class="code-box" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box" style="background: {{themeConfig.cardBg}}; color: {{themeConfig.textColor}};">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>给待办加“编辑”功能；把 mockFetch 改成真实请求；加入按完成状态筛选。</view>
+  </view>
+</view>

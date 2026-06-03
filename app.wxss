@@ -1,0 +1,55 @@
+page {
+  background: #f5f7fb;
+  color: #1f2937;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 24rpx;
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  margin-bottom: 16rpx;
+}
+
+.goal-box,
+.tip-box,
+.code-box {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 6rpx 16rpx rgba(15, 23, 42, 0.05);
+}
+
+.goal-title,
+.tip-title,
+.code-title {
+  color: #1d4ed8;
+  font-size: 28rpx;
+  font-weight: 600;
+  margin-bottom: 10rpx;
+}
+
+.code-text {
+  font-family: Menlo, Consolas, monospace;
+  font-size: 24rpx;
+  color: #334155;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  margin-right: 10rpx;
+}
+
+.badge-entry { background: #e0f2fe; color: #0369a1; }
+.badge-basic { background: #dcfce7; color: #166534; }
+.badge-advance { background: #fef3c7; color: #92400e; }

@@ -1,0 +1,62 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>掌握常见表单组件与 form 提交流程。</view>
+  </view>
+
+  <form class="card" bindsubmit="onSubmit" bindreset="onReset">
+    <view class="card-title">1) 基础示例 + 常见写法</view>
+
+    <view class="label">input</view>
+    <input class="input" name="username" placeholder="请输入昵称" value="{{username}}" bindinput="onInput" />
+
+    <view class="label">textarea</view>
+    <textarea class="textarea" name="intro" placeholder="写一句自我介绍" value="{{intro}}" bindinput="onIntroInput" />
+
+    <view class="label">checkbox</view>
+    <checkbox-group bindchange="onHobbyChange">
+      <label><checkbox value="阅读" checked />阅读</label>
+      <label><checkbox value="运动" />运动</label>
+      <label><checkbox value="编程" />编程</label>
+    </checkbox-group>
+
+    <view class="label">radio</view>
+    <radio-group bindchange="onGenderChange">
+      <label><radio value="男" checked="{{gender==='男'}}" />男</label>
+      <label><radio value="女" checked="{{gender==='女'}}" />女</label>
+    </radio-group>
+
+    <view class="label">switch / slider / picker</view>
+    <switch checked="{{openNotify}}" bindchange="onSwitchChange" />
+    <slider value="{{score}}" show-value min="0" max="100" bindchange="onSliderChange" />
+    <picker mode="selector" range="{{cityList}}" value="{{cityIndex}}" bindchange="onCityChange">
+      <view class="picker">当前城市：{{cityList[cityIndex]}}</view>
+    </picker>
+
+    <view class="btn-row">
+      <button type="primary" form-type="submit">提交表单</button>
+      <button form-type="reset">重置</button>
+    </view>
+  </form>
+
+  <view class="card">
+    <view class="card-title">2) 可交互练习区</view>
+    <view>实时数据：{{username || '未输入'}} / {{gender}} / 评分 {{score}} / {{cityList[cityIndex]}}</view>
+    <view class="result" wx:if="{{resultText}}">{{resultText}}</view>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>表单提交依赖 name；checkbox 返回数组；picker 返回下标，常见写法是再映射到真实值。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>加一个日期 picker；给输入项加校验；把提交结果存到缓存。</view>
+  </view>
+</view>

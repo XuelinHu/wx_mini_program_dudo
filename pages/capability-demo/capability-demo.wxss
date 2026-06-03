@@ -1,0 +1,8 @@
+.card { border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.input { background:#f8fafc; color:#0f172a; border-radius:10rpx; padding:12rpx; margin-bottom:10rpx; }
+.todo-row { display:flex; justify-content:space-between; align-items:center; margin-top:10rpx; padding:10rpx; background:#f8fafc; border-radius:10rpx; }
+.todo-text { flex:1; margin-right:10rpx; }
+.done { text-decoration:line-through; color:#94a3b8; }
+.req-item { padding:10rpx; border-bottom:1rpx solid #e2e8f0; }
+.hint,.empty { font-size:24rpx; color:#64748b; margin-top:10rpx; }

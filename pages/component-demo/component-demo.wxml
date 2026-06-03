@@ -1,0 +1,39 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>了解自定义组件创建、父传子 properties、子传父 triggerEvent。</view>
+  </view>
+
+  <simple-card
+    title="通用卡片组件 simple-card"
+    desc="点击卡片触发子组件事件，父页面接收后更新状态"
+    bind:cardtap="onCardTap"
+  >
+    <view>slot 内容：你可以在组件内部透传任意内容。</view>
+  </simple-card>
+
+  <view class="card">
+    <view class="card-title">模块列表项组件 module-item</view>
+    <module-item module="{{sampleModule}}" bind:open="onModuleOpen" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">可交互练习区</view>
+    <view class="message">子组件反馈：{{childMessage}}</view>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>组件负责封装 UI；页面负责组织数据。多页面复用组件可减少重复代码。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>给 simple-card 增加 type 属性；在 module-item 中新增收藏按钮并向父组件抛事件。</view>
+  </view>
+</view>

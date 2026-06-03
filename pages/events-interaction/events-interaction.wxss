@@ -1,0 +1,7 @@
+.card { background:#fff; border-radius:16rpx; padding:20rpx; margin-bottom:20rpx; }
+.card-title { font-weight:700; margin-bottom:12rpx; }
+.outer { background:#dbeafe; border-radius:12rpx; padding:20rpx; }
+.inner { margin-top:12rpx; background:#bfdbfe; border-radius:10rpx; padding:16rpx; }
+.input { background:#f8fafc; border-radius:10rpx; padding:14rpx; margin-bottom:10rpx; }
+.btn-row { display:flex; gap:12rpx; }
+.status { margin-top:10rpx; color:#1d4ed8; }

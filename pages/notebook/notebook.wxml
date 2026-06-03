@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="section-title">Learning Notes (from demo pages)</view>
+  <button type="warn" size="mini" bindtap="clearNotes">Clear Notes</button>
+
+  <view wx:if="{{notes.length === 0}}" class="empty-box">
+    No notes yet. Go to the Events page and tap "Write Learning Note".
+  </view>
+
+  <view wx:for="{{notes}}" wx:key="index" class="note-item">
+    <view class="note-time">{{item.time}}</view>
+    <view class="note-text">{{item.text}}</view>
+  </view>
+</view>

@@ -1,0 +1,9 @@
+{
+  "desc": "mini program playground sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}

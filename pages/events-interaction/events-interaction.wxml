@@ -1,0 +1,44 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>理解事件绑定、事件冒泡、输入监听、长按、状态切换与跨页反馈。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">1) bindtap 与 catchtap</view>
+    <view class="outer" bindtap="outerTap">
+      外层 bindtap
+      <view class="inner" catchtap="innerTap">内层 catchtap（点击我）</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">2) 输入监听 + 状态切换 + 长按</view>
+    <input class="input" placeholder="输入一些文字" bindinput="onInput" value="{{inputValue}}" />
+    <view class="btn-row">
+      <button size="mini" bindtap="toggleStatus">点击切换状态</button>
+      <button size="mini" bindlongpress="onLongPress">长按我</button>
+    </view>
+    <view class="status">当前状态：{{statusText}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">3) 页面间简单交互反馈</view>
+    <button size="mini" type="primary" bindtap="writeNote">写入学习笔记（去 Tab 页查看）</button>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>bind 允许冒泡；catch 会阻止冒泡。事件对象里可拿到 detail 与 currentTarget.dataset。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>给按钮加 data-type；把写笔记改为 navigateTo 传参；增加双击防抖处理。</view>
+  </view>
+</view>

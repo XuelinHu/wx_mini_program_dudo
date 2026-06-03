@@ -1,0 +1,50 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>掌握 flex、block/inline-block、盒模型、背景、rpx、页面滚动和 scroll-view。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">1) flex 布局</view>
+    <view class="row">
+      <view class="flex-item">A</view>
+      <view class="flex-item">B</view>
+      <view class="flex-item">C</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">2) block 与 inline-block 思维</view>
+    <view class="block-box">我是 block（独占一行）</view>
+    <view class="inline-box">inline-block 1</view>
+    <view class="inline-box">inline-block 2</view>
+  </view>
+
+  <view class="card {{useRound ? 'round' : ''}}">
+    <view class="card-title">3) margin / padding / border / background / rpx</view>
+    <view class="size-demo">300rpx x 120rpx 示例盒子</view>
+    <button size="mini" bindtap="toggleRound">切换圆角</button>
+  </view>
+
+  <view class="card">
+    <view class="card-title">4) 区域滚动 scroll-view</view>
+    <scroll-view class="scroll-box" scroll-y>
+      <view wx:for="{{[1,2,3,4,5,6,7,8]}}" wx:key="*this" class="scroll-item">滚动项 {{item}}</view>
+    </scroll-view>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>页面默认可滚动；局部滚动要给 scroll-view 固定高度；rpx 会随屏幕宽度自适应。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>把 flex 改成纵向；尝试 justify-content 不同值；把 scroll-box 高度改大或改小。</view>
+  </view>
+</view>

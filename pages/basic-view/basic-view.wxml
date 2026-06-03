@@ -1,0 +1,42 @@
+<view class="container">
+  <view class="goal-box">
+    <view class="goal-title">学习目标</view>
+    <view>认识并使用 view / text / rich-text / image / icon / progress。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">1) 基础示例</view>
+    <view class="sample-box">这是一个 view 容器</view>
+    <text selectable class="sample-text">这是 text，可长按复制。</text>
+    <rich-text nodes="{{richNodes}}"></rich-text>
+    <image class="demo-image" mode="{{imageMode}}" src="https://dummyimage.com/300x180/e2e8f0/334155&text=Image+Demo"></image>
+    <view class="icon-row">
+      <icon type="success" size="20"></icon>
+      <icon type="warn" size="20"></icon>
+      <icon type="cancel" size="20"></icon>
+    </view>
+    <progress percent="{{progress}}" active stroke-width="8" />
+  </view>
+
+  <view class="card">
+    <view class="card-title">2) 可交互练习区</view>
+    <button size="mini" bindtap="increaseProgress">增加进度</button>
+    <button size="mini" bindtap="changeImageMode" style="margin-top:12rpx;">切换 image mode</button>
+    <view class="hint">当前 image mode: {{imageMode}}，当前进度: {{progress}}%</view>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">学习要点</view>
+    <view>text 默认不换行，复杂富文本可用 rich-text；image 的 mode 会影响裁切；progress 常用于上传或步骤进度。</view>
+  </view>
+
+  <view class="code-box">
+    <view class="code-title">关键代码展示</view>
+    <text class="code-text" selectable>{{codeSnippet}}</text>
+  </view>
+
+  <view class="tip-box">
+    <view class="tip-title">你可以自己动手修改什么</view>
+    <view>把 progress 改成 5% 递增；将 image mode 扩展为 widthFix；尝试替换 richNodes 内容。</view>
+  </view>
+</view>
